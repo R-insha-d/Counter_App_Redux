@@ -1,0 +1,36 @@
+----------------------- Redux Toolkit --------------------------
+
+* What is Redux and Redux Toolkit
+
+ans : 
+     =====  What is Redux? ====
+
+Redux is a state management library for JavaScript applications.
+
+Commonly used with React to manage global app state.
+
+Stores the entire application state in one central store.
+
+State is read-only → it can only be changed by dispatching actions.
+
+Uses reducers (pure functions) to update the state.
+
+Helps avoid prop drilling and complex state passing.
+
+Makes state changes predictable and traceable.
+
+Follows unidirectional data flow.
+
+Best for medium to large applications with shared state.
+
+
+ ================  Core Concepts of Redux ===============
+
+ 
+Store → Holds the global state
+
+Action → Plain object describing what happened
+
+Reducer → Function that updates state based on action
+
+Dispatch → Sends an action to the store
